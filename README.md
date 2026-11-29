@@ -24,7 +24,7 @@ API REST en Flask con CRUD de estudiantes protegido con JWT y control de acceso 
        DB_PASSWORD=
        DB_NAME=academico1
 
-6. Registrar los usuarios de prueba (si no vienen en el .sql): `python crear_usuario.py`
+6. Registrar los usuarios: `python crear_usuario.py`
 7. Ejecutar la API: `python app.py` (http://127.0.0.1:5000)
 
 ## Usuarios de prueba
